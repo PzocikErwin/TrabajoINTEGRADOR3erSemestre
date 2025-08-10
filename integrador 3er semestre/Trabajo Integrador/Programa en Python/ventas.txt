@@ -1,0 +1,4 @@
+Empleado: juan
+Producto - Cant: coca - Subtotal: $250.00
+Total venta: $250.00
+---
